@@ -1,0 +1,15 @@
+# Public deployment repository. Only the reviewed static site is tracked.
+/*
+!/.gitignore
+!/.gitattributes
+!/vercel.json
+!/dist/
+!/dist/**
+.env*
+*.pem
+*.key
+*.log
+*.zip
+*.map
+.DS_Store
+Thumbs.db
